@@ -7,6 +7,18 @@
 	  "type": "hosts",
 	  "transformations": ["Compress"]
     },
+	{
+      "name": "ProtoConsent Advanced Tracking",
+      "source": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/lists/domains/protoconsent_advanced_tracking.txt",
+	  "type": "hosts",
+	  "transformations": ["Compress"]
+    },
+	{
+      "name": "Stalkerware Indicators List",
+      "source": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/refs/heads/master/generated/hosts_full",
+	  "type": "hosts",
+	  "transformations": ["Compress"]
+    },
  	{
       "name": "HaGeZi's Pro+ mini",
       "source": "https://hagezi-mirror.dnsbunker.org/adblock/pro.plus.txt",
@@ -16,12 +28,6 @@
       "name": "oisd small",
       "source": "https://small.oisd.nl",
 	  "type": "adblock"
-    },
-	{
-      "name": "Stalkerware Indicators List",
-      "source": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/refs/heads/master/generated/hosts_full",
-	  "type": "hosts",
-	  "transformations": ["Compress"]
     },
 	{
       "name": "HaGeZi's Vivo Tracker DNS Blocklist",
