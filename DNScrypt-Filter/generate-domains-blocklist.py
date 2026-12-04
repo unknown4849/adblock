@@ -317,11 +317,6 @@ def blocklists_from_config_file(
     # Process blocklists
     unique_names = set()
     for url, names in blocklists.items():
-        print(
-            "\n\n########## Blocklist from {} ##########\n".format(url),
-            file=output_fd,
-            end="\n",
-        )
         ignored, glob_ignored, allowed = 0, 0, 0
         list_names = []
         for name in names:
@@ -334,22 +329,8 @@ def blocklists_from_config_file(
             else:
                 list_names.append(name)
                 unique_names.add(name)
-
+                
         list_names.sort(key=name_cmp)
-        if ignored:
-            print("# Ignored duplicates: {}".format(ignored), file=output_fd, end="\n")
-        if glob_ignored:
-            print(
-                "# Ignored due to overlapping local patterns: {}".format(glob_ignored),
-                file=output_fd,
-                end="\n",
-            )
-        if allowed:
-            print(
-                "# Ignored entries due to the allowlist: {}".format(allowed),
-                file=output_fd,
-                end="\n",
-            )
         if ignored or glob_ignored or allowed:
             print(file=output_fd, end="\n")
         for name in list_names:
