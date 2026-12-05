@@ -1,5 +1,8 @@
 name: Build dnsfilter
 on:
+  push:
+    branches: 
+      - update
   schedule:
         - cron: '00 10 * * 0-6'
           timezone: "Asia/Jakarta"
@@ -39,7 +42,7 @@ jobs:
         run: |
           git add -u
           git commit -m "Auto update"
-          git push origin main/update
+          git push origin update
 
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
