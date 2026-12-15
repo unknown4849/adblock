@@ -21,7 +21,7 @@
     },
 	{
       "name": "ProtoConsent Advanced Tracking Extended",
-      "source": "https://raw.githubusercontent.com/ProtoConsent/data/refs/heads/main/lists/domains/protoconsent_advanced_tracking_extended.txtt",
+      "source": "https://raw.githubusercontent.com/ProtoConsent/data/refs/heads/main/lists/domains/protoconsent_advanced_tracking_extended.txt",
 	  "type": "hosts",
 	  "transformations": ["Compress"]
     },
