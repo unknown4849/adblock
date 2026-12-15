@@ -20,6 +20,12 @@
 	  "transformations": ["Compress"]
     },
 	{
+      "name": "ProtoConsent Advanced Tracking Extended",
+      "source": "https://raw.githubusercontent.com/ProtoConsent/data/refs/heads/main/lists/domains/protoconsent_advanced_tracking_extended.txtt",
+	  "type": "hosts",
+	  "transformations": ["Compress"]
+    },
+	{
       "name": "HaGeZi's Pro++ DNS Blocklist",
       "source": "https://hagezi-mirror.dnsbunker.org/adblock/pro.plus.txt",
 	  "type": "adblock"
