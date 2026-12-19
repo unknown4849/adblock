@@ -41,11 +41,6 @@
 	  "type": "adblock"
     },
 	{
-      "name": "1Hosts (Xtra)",
-      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_70.txt",
-	  "type": "adblock"
-    },
-	{
       "name": "HaGeZi's TikTok Extended Fingerprinting DNS Blocklist",
       "source": "https://hagezi-mirror.dnsbunker.org/adblock/native.tiktok.extended.txt",
 	  "type": "adblock"
