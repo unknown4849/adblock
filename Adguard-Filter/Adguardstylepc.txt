@@ -1,6 +1,6 @@
 !
 ! Title: Unified hosts Block - HP
-! Last modified: 2026-12-19T16:20:57.569Z
+! Last modified: 2026-12-19T16:54:55.043Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -136213,7 +136213,6 @@
 ||gcitrading.com^
 ||gcleaning.ru^
 ||gclnk.com^
-||gcloudsdk.com^
 ||gcmred.com^
 ||gcnnj.com^
 ||gcprivacy.com^
@@ -265796,6 +265795,11 @@
 ||ad-instantpage.tiktokv.us.ttdns4.com^
 ||h4g3z1-native-tiktok-extended.web.app^
 ||cdngarenanow-a.akamaihd.net^
+||jupiterlauncher.com^
+||intlgame.com^
+||fleetlogd.com^
+||vasdgame.com^
+||gcloudsdk.com^
 ||vod.susercontent.com^
 ||down-id.img.susercontent.com^
 ||play-hw-src.livestream.shopee.co.id^
