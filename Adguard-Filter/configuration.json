@@ -27,12 +27,7 @@
     },
 	{
       "name": "HaGeZi's Pro++ DNS Blocklist",
-      "source": "https://hagezi-mirror.dnsbunker.org/adblock/pro.plus.txt",
-	  "type": "adblock"
-    },
-	{
-      "name": "HaGeZi's Windows/Office Tracker DNS Blocklist",
-      "source": "https://hagezi-mirror.dnsbunker.org/adblock/native.winoffice.txt",
+      "source": "https://hagezi-mirror.dnsbunker.org/adblock/light.txt",
 	  "type": "adblock"
     },
 	{
