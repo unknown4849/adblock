@@ -21,12 +21,12 @@
     },
 	{
       "name": "No-google-firebaseparsed",
-      "source": "raw.githubusercontent.com/nickspaargaren/no-google/master/categories/firebaseparsed",
+      "source": "https://raw.githubusercontent.com/nickspaargaren/no-google/master/categories/firebaseparsed",
 	  "type": "hosts",
 	  "transformations": ["Compress"]
     },
 	{
-      "name": "No-google-firebaseparsed",
+      "name": "No-google-analyticsparsed",
       "source": "https://raw.githubusercontent.com/nickspaargaren/no-google/master/categories/analyticsparsed",
 	  "type": "hosts",
 	  "transformations": ["Compress"]
