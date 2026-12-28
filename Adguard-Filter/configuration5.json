@@ -51,6 +51,11 @@
 	  "type": "adblock"
     },
 	{
+      "name": "No-google",
+      "source": "https://raw.githubusercontent.com/nickspaargaren/no-google/master/pihole-google-adguard.txt",
+	  "type": "adblock"
+    },
+	{
       "name": "AntiGarena",
       "source": "AntiGarena.txt",
 	  "type": "adblock"
